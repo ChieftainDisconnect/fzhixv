@@ -1,0 +1,10 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+POST
+/api/v1/private/stoporder/place
+true
+{
+  "success": false,
+  "code": 0,
+  "message": "",
+  "data": 123
+}

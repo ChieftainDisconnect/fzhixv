@@ -1,0 +1,5 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+POST
+/api/v1/private/position/change_position_mode
+true
+{"success":true,"code":0}

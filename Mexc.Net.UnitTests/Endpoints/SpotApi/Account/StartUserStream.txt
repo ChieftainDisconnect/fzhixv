@@ -1,0 +1,7 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+POST
+/api/v3/userDataStream
+true
+{
+  "listenKey": "pqia91ma19a5s61cv6a81va65sdf19v8a65a1a5s61cv6a81va65sdf19v8a65a1"
+}

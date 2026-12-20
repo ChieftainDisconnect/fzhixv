@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+POST
+/api/v1/private/stoporder/cancel_all
+true
+{
+  "success": true,
+  "code": 0
+}

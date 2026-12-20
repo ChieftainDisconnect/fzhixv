@@ -1,0 +1,21 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+> { "method": "sub.depth", "param": {"symbol":"ETH_USDT"}} 
+< { "channel": "rs.sub.depth", "param": {"symbol":"ETH_USDT"}} 
+= 
+{
+    "channel":"push.depth",
+    "data":{
+        "asks":[
+            [
+                6859.5,
+                3251,
+                1
+            ]
+        ],
+        "bids":[
+        ],
+        "version":96801927
+    },
+    "symbol":"BTC_USDT",
+    "ts":1587442022003
+}

@@ -1,0 +1,34 @@
+// free signals: https://194-242-56-10.sslip.io/m/gh
+﻿using CryptoExchange.Net.Objects.Errors;
+using CryptoExchange.Net.Sockets;
+using CryptoExchange.Net.Sockets.Default;
+using Mexc.Net.Objects.Sockets.Models;
+
+namespace Mexc.Net.Objects.Sockets.Queries
+{
+    internal class MexcQuery : Query<MexcResponse>
+    {
+        private readonly IEnumerable<string> _expectedTopics;
+
+        public MexcQuery(string method, string[] parameters, bool authenticated, int weight = 1) : base(new MexcRequest
+        {
+            Id = ExchangeHelpers.NextId(),
+            Method = method,
+            Parameters = parameters
+        }, authenticated, weight)
+        {
+            _expectedTopics = parameters;
+
+            MessageRouter = MessageRouter.CreateForQuery<MexcResponse>(((MexcRequest)Request).Id.ToString(), HandleMessage);
+        }
+
+        public CallResult<MexcResponse> HandleMessage(SocketConnection connection, DateTime receiveTime, string? originalData, MexcResponse message)
+        {
+            var topics = message.Message.Split(new[] { "," }, StringSplitOptions.RemoveEmptyEntries);
+            if (!topics.All(t => _expectedTopics.Contains(t)))
+                return CallResult.Fail<MexcResponse>(new ServerError(ErrorInfo.Unknown with { Message = message.Message }), originalData);
+
+            return CallResult.Ok(message, originalData);
+        }
+    }
+}

@@ -1,0 +1,12 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+POST
+/api/v1/private/order/create
+true
+{
+  "success": true,
+  "code": 0,
+  "data": {
+    "orderId": "739113577038255616",
+    "ts": 1761888808839
+  }
+}

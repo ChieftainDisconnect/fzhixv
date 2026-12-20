@@ -1,0 +1,48 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+GET
+/api/v3/capital/config/getall
+true
+[
+  {
+    "coin": "EOS",
+    "name": "EOS",
+    "networkList": [
+      {
+          "coin": "EOS",
+          "depositDesc": null,
+          "depositEnable": true,
+          "minConfirm": 0,
+          "name": "EOS",
+          "network": "EOS",
+          "withdrawEnable": false,
+          "withdrawFee": "0.000100000000000000",
+          "withdrawIntegerMultiple": "0.000001",
+          "withdrawMax": "10000.000000000000000000",
+          "withdrawMin": "0.001000000000000000",
+          "sameAddress": false,
+          "contract": "TN3W4H6rK2ce4vX9YnFQHwKENnHjoxbm9",
+          "withdrawTips": "Both a MEMO and an Address are required.",
+          "depositTips": "Both a MEMO and an Address are required.",
+          "netWork": "EOS"
+      },
+      {
+          "coin": "BTC",
+          "depositDesc": null,
+          "depositEnable": true,
+          "minConfirm": 0,
+          "name": "BTC-BSC",
+          "network": "BEP20(BSC)",
+          "withdrawEnable": true,
+          "withdrawFee": "0.000010000000000000",
+          "withdrawIntegerMultiple": null,
+          "withdrawMax": "100.000000000000000000",
+          "withdrawMin": "0.000100000000000000",
+          "sameAddress": false,
+          "contract": "0x7130d2a12b9bcbfae4f2634d864a1ee1ce3ead9c",
+          "withdrawTips": null,
+          "depositTips": null,
+          "netWork": "BTC"
+      }
+    ]
+  }
+]

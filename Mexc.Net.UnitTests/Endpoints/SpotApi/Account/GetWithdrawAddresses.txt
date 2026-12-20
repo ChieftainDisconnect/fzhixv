@@ -1,0 +1,27 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+GET
+/api/v3/capital/withdraw/address
+true
+{
+    "data": [
+        {
+            "coin": "USDT",
+            "network": "TRC20",
+            "netWork": "TRX",
+            "address": "TArGWdTApuuZtiWMjupXqbZqQYsBTy126o",
+            "addressTag": "test",
+            "memo": null
+        },
+        {
+            "coin": "USDT",
+            "network": "BEP20(BSC)",
+            "netWork": "BSC",
+            "address": "0xa82898C70BeB5E1b1621fdA62fD17Ba27227BBC5",
+            "addressTag": "usdt",
+            "memo": null
+        }
+    ],
+    "totalRecords": 2,
+    "page": 1,
+    "totalPageNum": 1
+}

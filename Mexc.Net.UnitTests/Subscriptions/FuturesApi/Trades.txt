@@ -1,0 +1,19 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+> { "method": "sub.deal", "param": {"symbol":"ETH_USDT"}} 
+< { "channel": "rs.sub.deal", "param": {"symbol":"ETH_USDT"}} 
+= 
+{
+    "symbol":"BTC_USDT",
+    "data": [
+        {
+            "p":91847.4,
+            "v":49,
+            "T":2,
+            "O":3,
+            "M":2,
+            "t":1763645012047
+        }
+    ],
+    "channel":"push.deal",
+    "ts":1763645012047
+}

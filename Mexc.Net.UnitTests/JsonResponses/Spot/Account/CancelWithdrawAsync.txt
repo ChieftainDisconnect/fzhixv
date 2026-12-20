@@ -1,0 +1,4 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+{
+    "id": "ca7bd51895134fb5bd749f1cf875b8af"
+}

@@ -1,0 +1,37 @@
+// 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+namespace Mexc.Net.Objects.Models.Futures
+{
+    /// <summary>
+    /// Balance info
+    /// </summary>
+    public record MexcFuturesBalanceUpdate
+    {
+        /// <summary>
+        /// ["<c>currency</c>"] Asset
+        /// </summary>
+        [JsonPropertyName("currency")]
+        public string Asset { get; set; } = string.Empty;
+        /// <summary>
+        /// ["<c>positionMargin</c>"] Position margin
+        /// </summary>
+        [JsonPropertyName("positionMargin")]
+        public decimal PositionMargin { get; set; }
+        /// <summary>
+        /// ["<c>availableBalance</c>"] Available balance
+        /// </summary>
+        [JsonPropertyName("availableBalance")]
+        public decimal AvailableBalance { get; set; }
+        /// <summary>
+        /// ["<c>frozenBalance</c>"] Frozen balance
+        /// </summary>
+        [JsonPropertyName("frozenBalance")]
+        public decimal FrozenBalance { get; set; }
+        /// <summary>
+        /// ["<c>bonus</c>"] Bonus
+        /// </summary>
+        [JsonPropertyName("bonus")]
+        public decimal Bonus { get; set; }
+    }
+
+
+}

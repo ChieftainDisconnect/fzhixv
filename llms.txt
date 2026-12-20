@@ -1,0 +1,13 @@
+# Mexc.Net
+
+A .NET client for MEXC Spot and Futures REST/WebSocket APIs, account operations, orders, and subaccounts.
+
+- [Consumer skill](.claude/skills/mexc-net/SKILL.md)
+- [API routing](.claude/skills/mexc-net/references/api-surfaces.md)
+- [Usage snippets](.claude/skills/mexc-net/references/usage.md)
+- [Operational considerations](.claude/skills/mexc-net/references/safety.md)
+- [README](README.md)
+- [Repository development](AGENTS.md)
+- [Public client interfaces](Mexc.Net/Interfaces/Clients/)
+- [Library project](Mexc.Net/Mexc.Net.csproj)
+- [Complete examples](Examples/ai-friendly/)

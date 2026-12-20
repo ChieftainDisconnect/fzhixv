@@ -1,0 +1,8 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+POST
+/api/v1/private/position/change_auto_add_im
+true
+{
+  "success": true,
+  "code": 0
+}
